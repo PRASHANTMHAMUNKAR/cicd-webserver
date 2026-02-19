@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pacific Cloud Tech - Home | IT Solutions & Hardware</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <span class="logo-icon">🌊</span>
+                Pacific Cloud Tech
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li>
+                        <div class="cart-icon" onclick="alert('Cart feature - Navigate to Products page to shop!')">
+                            🛒
+                            <span class="cart-count">0</span>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+            <!-- Mobile Menu Toggle -->
+            <div class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                ☰
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to Pacific Cloud Tech</h1>
+            <p class="hero-subtitle">Your Trusted Partner for Premium IT Hardware & Accessories</p>
+            <p class="hero-description">Quality Products | Competitive Prices | Expert Support</p>
+            <div class="hero-buttons">
+                <a href="products.html" class="btn btn-primary">Shop Now</a>
+                <a href="about.html" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat-card">
+                <div class="stat-number">500+</div>
+                <div class="stat-label">Happy Customers</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">1000+</div>
+                <div class="stat-label">Products Available</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">24/7</div>
+                <div class="stat-label">Customer Support</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose Us?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">✅</div>
+                    <h3>Genuine Products</h3>
+                    <p>100% authentic hardware from authorized distributors with manufacturer warranty</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Best Prices</h3>
+                    <p>Competitive pricing and regular discounts to give you maximum value</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚚</div>
+                    <h3>Fast Delivery</h3>
+                    <p>Quick and secure delivery across India with order tracking</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛠️</div>
+                    <h3>Expert Support</h3>
+                    <p>Technical assistance and after-sales support from our expert team</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-section">
+        <div class="container">
+            <h2 class="section-title">Shop by Category</h2>
+            <div class="categories-grid">
+                <a href="products.html?category=storage" class="category-card">
+                    <div class="category-icon">💾</div>
+                    <h3>Storage Solutions</h3>
+                    <p>RAM, HDD, SSD</p>
+                </a>
+                <a href="products.html?category=processor" class="category-card">
+                    <div class="category-icon">⚙️</div>
+                    <h3>Processors</h3>
+                    <p>Intel & AMD CPUs</p>
+                </a>
+                <a href="products.html?category=laptops" class="category-card">
+                    <div class="category-icon">💻</div>
+                    <h3>Laptops</h3>
+                    <p>Business & Gaming</p>
+                </a>
+                <a href="products.html?category=peripherals" class="category-card">
+                    <div class="category-icon">🖱️</div>
+                    <h3>Peripherals</h3>
+                    <p>Mouse, Keyboard, Headphones</p>
+                </a>
+                <a href="products.html?category=components" class="category-card">
+                    <div class="category-icon">🔧</div>
+                    <h3>Components</h3>
+                    <p>Motherboards, PSU, Cabinets</p>
+                </a>
+                <a href="products.html?category=accessories" class="category-card">
+                    <div class="category-icon">🖥️</div>
+                    <h3>Accessories</h3>
+                    <p>Monitors, Printers & More</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="featured-products">
+        <div class="container">
+            <h2 class="section-title">Featured Products</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-badge">Hot Deal</div>
+                    <div class="product-image">💾</div>
+                    <div class="product-info">
+                        <h3>Corsair 16GB DDR4 RAM</h3>
+                        <p class="product-category">Memory</p>
+                        <p class="product-price">₹4,999</p>
+                        <a href="products.html" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Popular</div>
+                    <div class="product-image">💻</div>
+                    <div class="product-info">
+                        <h3>Dell Inspiron 15</h3>
+                        <p class="product-category">Laptop</p>
+                        <p class="product-price">₹45,999</p>
+                        <a href="products.html" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">New</div>
+                    <div class="product-image">⚙️</div>
+                    <div class="product-info">
+                        <h3>Intel Core i5 12th Gen</h3>
+                        <p class="product-category">Processor</p>
+                        <p class="product-price">₹18,999</p>
+                        <a href="products.html" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Sale</div>
+                    <div class="product-image">🖱️</div>
+                    <div class="product-info">
+                        <h3>Razer Gaming Mouse</h3>
+                        <p class="product-category">Peripherals</p>
+                        <p class="product-price">₹3,999</p>
+                        <a href="products.html" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="products.html" class="btn btn-primary">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Excellent service and genuine products. Bought a gaming laptop and it was delivered within 2 days. Highly recommended!"</p>
+                    <p class="testimonial-author">- Rajesh Kumar, Mumbai</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Best prices in the market for computer hardware. The team is very knowledgeable and helped me build my PC."</p>
+                    <p class="testimonial-author">- Priya Sharma, Delhi</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Great experience! They have a wide range of products and the customer support is amazing. Will definitely buy again."</p>
+                    <p class="testimonial-author">- Amit Patel, Bangalore</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Upgrade Your Tech?</h2>
+            <p>Browse our extensive collection of IT hardware and accessories</p>
+            <div class="cta-buttons">
+                <a href="products.html" class="btn btn-primary-light">Start Shopping</a>
+                <a href="contact.html" class="btn btn-outline-light">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Pacific Cloud Tech</h3>
+                <p>Your trusted partner for quality IT hardware and accessories since 2020.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="products.html?category=storage">Storage</a></li>
+                    <li><a href="products.html?category=laptops">Laptops</a></li>
+                    <li><a href="products.html?category=peripherals">Peripherals</a></li>
+                    <li><a href="products.html?category=components">Components</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li>📧 info@pacificcloudtech.info</li>
+                    <li>📞 +91 XXXXXXXXXX</li>
+                    <li>📍 Your Address Here</li>
+                    <li>🕒 Mon-Sat: 10AM-7PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Pacific Cloud Tech. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            const nav = document.querySelector('nav');
+            nav.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

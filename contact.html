@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Pacific Cloud Tech</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <span class="logo-icon">🌊</span>
+                Pacific Cloud Tech
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li>
+                        <div class="cart-icon" onclick="alert('Cart feature - Navigate to Products page to shop!')">
+                            🛒
+                            <span class="cart-count">0</span>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                ☰
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>We're here to help! Get in touch with us</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <h2>Send Us a Message</h2>
+                    <form id="contactForm" onsubmit="handleSubmit(event)">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="+91 XXXXXXXXXX">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="product-inquiry">Product Inquiry</option>
+                                <option value="bulk-order">Bulk Order</option>
+                                <option value="technical-support">Technical Support</option>
+                                <option value="warranty">Warranty Claim</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="6" required placeholder="Tell us how we can help you..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                    <div id="formMessage" class="form-message"></div>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="contact-info-container">
+                    <h2>Get In Touch</h2>
+                    
+                    <div class="contact-info-card">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h3>Visit Us</h3>
+                            <p>Pacific Cloud Tech<br>
+                            4/C Mhada Colony Bombay Dyeing <br>
+                            Naigaon Dadar, Mumbai-400014<br>
+                            India</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-details">
+                            <h3>Call Us</h3>
+                            <p>Phone: +91 XXXXXXXXXX<br>
+                            WhatsApp: +91 XXXXXXXXXX<br>
+                            Toll Free: 1800-XXX-XXXX</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-details">
+                            <h3>Email Us</h3>
+                            <p>General: info@pacificcloudtech.info<br>
+                            Sales: sales@pacificcloudtech.info<br>
+                            Support: support@pacificcloudtech.info</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-icon">🕒</div>
+                        <div class="contact-details">
+                            <h3>Business Hours</h3>
+                            <p>Monday - Saturday: 10:00 AM - 7:00 PM<br>
+                            Sunday: Closed<br>
+                            <em>We respond to emails within 24 hours</em></p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <h3>Follow Us</h3>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon" title="Facebook">📘</a>
+                            <a href="#" class="social-icon" title="Instagram">📷</a>
+                            <a href="#" class="social-icon" title="Twitter">🐦</a>
+                            <a href="#" class="social-icon" title="LinkedIn">💼</a>
+                            <a href="#" class="social-icon" title="YouTube">📹</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <h2 class="section-title">Find Us on Map</h2>
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/place/4C,+Mauli+Society,+Bombay+Dyeing+Mill+Worker+Compound/@19.0097042,72.8495475,685m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3be7cf0022295cdd:0x4119a5aa6b9fd619!8m2!3d19.0096991!4d72.8521224!16s%2Fg%2F11wvfdvh2s?entry=ttu&g_ep=EgoyMDI2MDIxMS4wIKXMDSoASAFQAw%3D%3D" 
+                    width="100%" 
+                    height="450" 
+                    style="border:0; border-radius: 10px;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+                <p class="map-note">*This is a general location map. Please contact us for exact directions.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>What are your payment methods?</h3>
+                    <p>We accept all major payment methods including UPI, Credit/Debit Cards, Net Banking, and Cash on Delivery (for select locations).</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do you offer warranty on products?</h3>
+                    <p>Yes, all our products come with manufacturer warranty. Warranty period varies by product and manufacturer.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What is your return policy?</h3>
+                    <p>We offer a 7-day return policy for defective products. Products must be unused and in original packaging.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do you provide installation services?</h3>
+                    <p>Yes, we offer installation and setup services for laptops, desktops, and peripherals at an additional cost.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can I get bulk discounts?</h3>
+                    <p>Yes, we offer special pricing for bulk orders and corporate clients. Please contact our sales team for a quote.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do you ship pan-India?</h3>
+                    <p>Yes, we ship to all locations across India. Delivery time varies based on location (typically 2-7 business days).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Pacific Cloud Tech</h3>
+                <p>Your trusted partner for quality IT hardware and accessories since 2020.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="products.html?category=storage">Storage</a></li>
+                    <li><a href="products.html?category=laptops">Laptops</a></li>
+                    <li><a href="products.html?category=peripherals">Peripherals</a></li>
+                    <li><a href="products.html?category=components">Components</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li>📧 info@pacificcloudtech.info</li>
+                    <li>📞 +91 XXXXXXXXXX</li>
+                    <li>📍 Your Address Here</li>
+                    <li>🕒 Mon-Sat: 10AM-7PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Pacific Cloud Tech. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            const nav = document.querySelector('nav');
+            nav.classList.toggle('active');
+        }
+
+        function handleSubmit(event) {
+            event.preventDefault();
+            
+            const formMessage = document.getElementById('formMessage');
+            const form = document.getElementById('contactForm');
+            
+            // Get form data
+            const formData = new FormData(form);
+            const data = Object.fromEntries(formData);
+            
+            // Show success message
+            formMessage.className = 'form-message success';
+            formMessage.textContent = 'Thank you for contacting us! We will get back to you within 24 hours.';
+            formMessage.style.display = 'block';
+            
+            // Reset form
+            form.reset();
+            
+            // Hide message after 5 seconds
+            setTimeout(() => {
+                formMessage.style.display = 'none';
+            }, 5000);
+            
+            // In a real application, you would send this data to a server
+            console.log('Form submitted with data:', data);
+        }
+    </script>
+</body>
+</html>
